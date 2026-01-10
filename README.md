@@ -60,7 +60,7 @@ Customer Behavior Dashboard – Key Insights :
 7. Breaks down revenue by age group, revealing that Young Adults and Middle-aged customers contribute the highest revenue.
 8. Compares sales across age groups and gender, showing purchasing trends between male and female customers.
 9. Includes interactive filters for Gender, Subscription Status, Discount Applied, and Category to enable dynamic analysis.
-10.Designed to support data-driven decision-making by identifying customer segments, purchasing patterns, and revenue drivers.
+10. Designed to support data-driven decision-making by identifying customer segments, purchasing patterns, and revenue drivers.
 
 
 Dashboard :
@@ -83,4 +83,4 @@ Key Learnings :
 Author :
 
 Sparsh Agarwal
-Data Engineering Enthusiast
+(Data Engineering Enthusiast)
